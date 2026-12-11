@@ -1,0 +1,36 @@
+RELEASE SOURCE NOTICE TEMPLATE — fill all fields before packaging
+
+Application: {{PROJECT_NAME}}
+Application version / build identifier: {{APP_VERSION_AND_BUILD}}
+Canonical repository: {{REPOSITORY_URL}}
+Exact source revision or protected release tag: {{SOURCE_REVISION}}
+Corresponding Source archive: {{SOURCE_ARCHIVE_URL}}
+Matching build instructions: {{BUILD_INSTRUCTIONS_URL_OR_ARCHIVE_PATH}}
+Source archive checksum, if supplied: {{SOURCE_ARCHIVE_CHECKSUM_OR_NOT_USED}}
+
+Base source license: GNU General Public License version 3 only
+Additional permission: Mobile Store Distribution and Installation Exception 1.0
+Exception scope and rights holders: {{EXCEPTION_COVERAGE_REFERENCE}}
+
+The source archive and build materials correspond to this application release
+and are available to recipients at no additional charge under GPLv3. They
+include modifications, ordinary build and packaging files, required build
+configuration and entitlement declarations, dependency information, and the
+instructions needed to build the corresponding released program.
+
+The additional permission does not require the publisher to enable replacement
+of the installed binary or execution of modified binaries on the recipient's
+target device. Private production signing keys, platform account credentials,
+and information required solely to overcome those installation restrictions
+are excluded; ordinary required build inputs remain included.
+
+Accompanying files:
+  LICENSE.txt
+  MOBILE-STORE-EXCEPTION.md
+  THIRD_PARTY_NOTICES.md
+
+Retrieve this notice and the licensing documents through the application's
+own accessible Content > License and Source view.
+
+If the project preserves an existing GPLv3-or-later grant, update the base
+license line consistently before release. Remove this template instruction.
